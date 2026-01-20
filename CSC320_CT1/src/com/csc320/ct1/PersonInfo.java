@@ -1,7 +1,6 @@
 package com.csc320.ct1;
 
 public class PersonInfo {
-
 	public static void main(String[] args) {
         String firstName = "John";
         String lastName = "Smith";
@@ -15,5 +14,4 @@ public class PersonInfo {
         System.out.println(city);
         System.out.println(zipCode);
     }
-	
 }
